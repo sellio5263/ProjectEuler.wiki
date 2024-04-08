@@ -13,3 +13,4 @@
 |--|--|--|--|--|
 | Problem 43 | Sub-string Divisibility | [#30](./issues/30) | 6.10907 secs | ``Incomplete`` |
 ### Over 10 Seconds
+### Over 30 Seconds
